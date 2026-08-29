@@ -1,11 +1,24 @@
 # Project Description
 
-This project is created as part of a Git and GitHub practical assignment.
+## Overview
 
-The purpose of this project is to practice:
+This project was created to practice Git and GitHub.
+
+## Features
+
+The project contains a simple Python calculator.
+
+It currently supports:
+
+- Addition
+- Subtraction
+- Multiplication
+
+## Git Features Practiced
 
 - Git initialization
-- Creating commits
-- Creating branches
-- Merging branches
+- Commits
+- Branch creation
+- Branch merging
+- GitHub remote repository
 - Pushing code to GitHub
