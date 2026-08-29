@@ -1,15 +1,22 @@
 # Git Practice Project
 
-This project is created for practicing Git and GitHub.
-
-## Author
-
-Ibrahim Kholil
-
-# Git Practice Project
+## 👤 Student Information
 
 **Name:** Ibrahim Kholil
-## What this project does
+
+## 📌 Project Description
+
 This is a Git and GitHub practice project.
-It demonstrates basic Git commands, branching, merging,
-and a simple Python calculator program.
+
+## 🎯 Features
+
+- Display student name
+- Display current date
+- Addition
+- Subtraction
+
+## 🛠️ Technologies
+
+- Python
+- Git
+- GitHub
